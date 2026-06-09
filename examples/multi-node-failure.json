@@ -1,0 +1,9 @@
+{
+  "regional_disruptor_specifications": [
+    {
+      "region_code": "us-central1",
+      "is_whole_region": false,
+      "pods": ["cockroachdb-abc123", "cockroachdb-def456"]
+    }
+  ]
+}
